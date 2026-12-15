@@ -130,8 +130,10 @@
     li.appendChild(document.createTextNode(r[1])); $("timeList").appendChild(li);
   });
   $("summaryText").textContent = S.summary;
+  S.verification.forEach(function (t) { $("verifList").appendChild(el("li", "", t)); });
 
   render();
 })();
+
 
 

@@ -19,15 +19,19 @@
       ],
       changed: [
         "US buyers can purchase select software without first setting up an AWS account.",
-        "AI agents can buy select products on their own within set spending limits, paid in USD on the existing AWS bill. Transactions are auditable in AWS CloudTrail.",
+        "AI agents can buy select products on their own through agentic payments (x402 protocol, AgentCore payments), within set spending limits, paid in USD on the existing AWS bill.",
+        "Every agent-initiated transaction can be audited in AWS CloudTrail.",
         "Procurement tools such as Coupa and SAP Ariba are supported.",
-        "New Data as a Service category and AWS RTB Fabric Modules add new channels."
+        "New Data as a Service category adds a channel for data providers.",
+        "AWS RTB Fabric Modules, generally available through AWS Marketplace from 19 November 2026, add a channel for advertising technology companies."
       ],
       opportunity: "Prepare Marketplace listings for discovery, purchase and deployment by people and AI agents.",
       links: [
-        ["AWS Marketplace blog: humans and agents buy, deploy and transact", "https://aws.amazon.com/blogs/awsmarketplace/aws-marketplace-helps-humans-and-agents-buy-deploy-and-transact/"],
+        ["AWS Marketplace blog: humans and agents buy, deploy and transact (also covers CloudTrail auditing)", "https://aws.amazon.com/blogs/awsmarketplace/aws-marketplace-helps-humans-and-agents-buy-deploy-and-transact/"],
         ["Agent mode", "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace/aws-marketplace-agent-mode-expansion/"],
-        ["Data as a Service", "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-data-as-a-service/"]
+        ["Agentic payments with AgentCore", "https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-agentic-payments-agentcore/"],
+        ["Data as a Service", "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-data-as-a-service/"],
+        ["AWS RTB Fabric Modules", "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-rtb-fabric-modules-marketplace/"]
       ]
     },
     {
@@ -53,15 +57,16 @@
       id: "bvr", group: "B. AI delivery and Specializations", priority: 6,
       title: "Business Value Realization (BVR): Competency and AI-generated Value Realization Plans", status: "Enhancement", date: "Competency June 2026, plans 19 Nov 2026",
       types: ["Services"],
-      launched: [
-        "Earlier in 2026, not a re:Invent launch: the BVR motion launched on 16 June 2026, and the BVR Competency has had launch partners since June 2026."
-      ],
+      launched: [],
       changed: [
-        "New in November 2026: Partner Central Agents can generate Value Realization Plans (posted 19 November 2026).",
+        "Partner Central Agents can generate Value Realization Plans (posted 19 November 2026), so partners no longer start a plan from a blank page.",
         "The 2 December post positions BVR as the post-go-live step after FDE delivery."
       ],
+      note: "Existing programme context: the BVR motion launched on 16 June 2026, together with the BVR Competency. Neither is a re:Invent launch.",
       opportunity: "Use value assessments and Value Realization Plans to show measurable cost savings, productivity or revenue outcomes, which supports renewal and expansion.",
       links: [
+        ["BVR motion launch (16 June 2026)", "https://aws.amazon.com/about-aws/whats-new/2026/06/aws-partner-business-value-realization/"],
+        ["BVR motion and Competency: APN blog", "https://aws.amazon.com/blogs/apn/accelerate-customer-outcomes-with-the-aws-business-value-realization-motion/"],
         ["BVR Competency", "https://aws.amazon.com/partners/business-value-realization/"],
         ["AI-generated Value Realization Plans", "https://aws.amazon.com/about-aws/whats-new/2026/11/partner-central-agents-bvr-vrp/"]
       ]
@@ -73,7 +78,7 @@
       launched: [],
       changed: [
         "AWS Data Competency adds new categories, including Open Data and Interoperability, and performance-based benefits.",
-        "Amazon Connect Customer Competency now also covers Software Partners. The main re:Invent post says Technology Partners. The AWS announcement page says Software Partners.",
+        "Amazon Connect Customer Competency now also covers Software Partners.",
         "Agentic application review cuts processing from about one month to one week for the Data, FDE, SMB, CloudOps, and Migration and Modernization Competencies.",
         "Specialization badges and case studies now appear in Marketplace listings."
       ],
@@ -236,6 +241,14 @@
     6: "Competency launched June 2026; AI-generated plans added November 2026"
   },
 
+  verification: [
+    "Opened and read in full while preparing this page: the main re:Invent partner roundup (APN Blog, 2 December 2026) and the AWS Marketplace blog on agents buying, deploying and transacting.",
+    "Dedicated announcement pages checked earlier in the research: Demand Center, Partner Central analytics, FDE Competency and BVR.",
+    "Located through search, with titles and dates seen but not opened in full: Agentic payments with AgentCore, AWS RTB Fabric Modules and the June 2026 BVR motion announcement.",
+    "Taken from the main roundup only: APT adoption figures, MAP changes and reseller incentive timing, the Unified Funding Framework, MSP changes, Security Health Improvement Program and AWS Continuum, Revenue Measurement, Partnerships for Good, and the FDE Competency eligibility rules.",
+    "The remaining links on this page were supplied with the research and have not each been independently verified. Dates not shown on an AWS page are given as November 2026 or omitted."
+  ],
+
   timeline: [
     ["16 June 2026", "BVR motion launched; BVR Competency launch partners named"],
     ["October 2026", "FDE Pathways launched"],
@@ -251,5 +264,6 @@
     ["Mid-2027", "MAP moves from three phases to two"]
   ]
 };
+
 
 
