@@ -1,0 +1,59 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AWS re:Invent 2026: Partner Announcements</title>
+  <meta name="description" content="AWS re:Invent 2026 partner announcements: what AWS launched, what changed, and the opportunity for partners.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow" id="date"></p>
+      <h1>AWS re:Invent 2026<br>Partner Announcements</h1>
+      <p class="lead">What AWS launched, what changed, and what it means for AWS partners.</p>
+      <a class="btn" id="srcLink" target="_blank" rel="noopener noreferrer"></a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card" id="summary">
+      <h2>Summary for management</h2>
+      <p id="summaryText"></p>
+    </section>
+    <section class="card" id="priorities">
+      <h2>Six priorities</h2>
+      <table>
+        <thead><tr><th>#</th><th>Announcement</th><th>Why it matters</th></tr></thead>
+        <tbody id="prioBody"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <nav class="toolbar">
+    <div class="wrap">
+      <input id="search" type="search" placeholder="Search announcements, e.g. MAP, Marketplace, security" aria-label="Search">
+      <div id="filters" class="chips" role="group" aria-label="Filter by partner type"></div>
+    </div>
+  </nav>
+
+  <main class="wrap layout">
+    <aside class="toc"><strong>Announcements</strong><ol id="toc"></ol></aside>
+    <div>
+      <p id="empty" class="empty" hidden>No announcements match your search.</p>
+      <div id="sections"></div>
+
+      <section class="card" id="timeline">
+        <h2>Timeline</h2>
+        <ul id="timeList" class="plain"></ul>
+      </section>
+    </div>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
+
+
