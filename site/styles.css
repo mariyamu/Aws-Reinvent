@@ -52,3 +52,13 @@ td a { color:#0b5cad; }
 .blk.opp p { margin:0; }
 .callout { background:#eef5fd; border-left:4px solid #0b5cad; padding:8px 14px; border-radius:4px; margin:14px 0 0; font-size:15px; }
 .cols:has(> :only-child) { grid-template-columns:1fr; }
+
+.quick p { margin:0 0 8px; }
+details.more { margin-top:10px; }
+details.more summary { cursor:pointer; color:#0b5cad; font-size:14px; font-weight:600; }
+details.more[open] summary { margin-bottom:10px; }
+
+.quick p { margin:0 0 8px; }
+details.more { margin-top:10px; }
+details.more summary { cursor:pointer; color:#0b5cad; font-size:14px; font-weight:600; }
+details.more[open] summary { margin-bottom:10px; }

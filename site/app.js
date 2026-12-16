@@ -67,7 +67,7 @@
   function matches(s) {
     if (active !== "All" && s.types.indexOf(active) < 0) return false;
     if (!query) return true;
-    var hay = [s.title, s.group, s.status, s.opportunity, s.note || ""]
+    var hay = [s.title, s.group, s.status, s.opportunity, s.note || "", s.quick.what, s.quick.why, s.quick.benefit]
       .concat(s.launched, s.changed, s.types).join(" ").toLowerCase();
     return hay.indexOf(query) >= 0;
   }
@@ -102,14 +102,21 @@
       head.appendChild(el("span", "tag", s.status));
       card.appendChild(head);
 
+      var qk = el("div", "quick");
+      [["What", s.quick.what], ["Why", s.quick.why], ["Benefit", s.quick.benefit]].forEach(function (r) {
+        var p = el("p"); p.appendChild(el("strong", "", r[0] + ": ")); p.appendChild(document.createTextNode(r[1])); qk.appendChild(p);
+      });
+      card.appendChild(qk);
+
+      var det = el("details", "more");
+      det.appendChild(el("summary", "", "Full details: what AWS launched, what changed, opportunity"));
       var cols = el("div", "cols");
       if (s.launched.length) cols.appendChild(block("What AWS launched", "launched", list(s.launched)));
       if (s.changed.length) cols.appendChild(block("What changed", "changed", list(s.changed)));
-      card.appendChild(cols);
-
-      if (s.note) card.appendChild(el("p", "callout", s.note));
-      var opp = el("p", "", s.opportunity);
-      card.appendChild(block("Partner opportunity", "opp", opp));
+      det.appendChild(cols);
+      if (s.note) det.appendChild(el("p", "callout", s.note));
+      det.appendChild(block("Partner opportunity", "opp", el("p", "", s.opportunity)));
+      card.appendChild(det);
 
       var meta = el("div", "meta");
       meta.appendChild(el("span", "lbl", "Relevant for:"));
@@ -134,6 +141,8 @@
 
   render();
 })();
+
+
 
 
 

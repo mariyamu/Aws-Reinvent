@@ -10,6 +10,7 @@
 
   announcements: [
     {
+      quick: { what: "Buyers describe a business need and get recommendations, and agent mode handles compliance, checkout and deployment, with a human confirming every purchase. AI agents can also buy select products on their own within set spending limits.", why: "AWS says the biggest barrier is rarely finding a product. It is everything after, such as account setup, approvals, procurement, compliance and deployment.", benefit: "More ways for people and agents to discover and buy your listings, and deals that move through procurement faster. New categories such as data as a service open new channels." },
       id: "marketplace", group: "A. AWS Marketplace", priority: 0,
       title: "Agent mode and AI-agent purchasing", status: "New", date: "Nov 2026, featured in the 2 Dec post",
       types: ["Software", "Resellers"],
@@ -35,6 +36,7 @@
       ]
     },
     {
+      quick: { what: "The first AWS Specialization validating agentic AI delivery from pilot to production, built on credentialed engineers working inside customer code.", why: "Customers need agentic systems running in their own workflows and controls, and they want proof you have done it before.", benefit: "A credential customers can see, and production delivery in weeks rather than months." },
       id: "fde", group: "B. AI delivery and Specializations", priority: 1,
       title: "Forward Deployed Engineering (FDE) Competency", status: "New", date: "Announced 29 Nov 2026, eve of re:Invent",
       types: ["Services"],
@@ -54,6 +56,7 @@
       ]
     },
     {
+      quick: { what: "A Competency validating that you can tie AWS investments to measurable savings, productivity or revenue. AI in Partner Central can generate a Value Realization Plan in minutes.", why: "Omdia puts 61% of partner revenue after the sale, so proving value matters for renewals.", benefit: "Proof of results after go-live that supports renewal and expansion. The Competency itself launched in June 2026. The AI plans are the new part." },
       id: "bvr", group: "B. AI delivery and Specializations", priority: 6,
       title: "Business Value Realization (BVR): Competency and AI-generated Value Realization Plans", status: "Enhancement", date: "Competency June 2026, plans 19 Nov 2026",
       types: ["Services"],
@@ -72,6 +75,7 @@
       ]
     },
     {
+      quick: { what: "The Data Competency adds new categories and performance-based benefits, including Open Data and Interoperability. Amazon Connect Customer expanded to Software Partners on 19 November.", why: "Customers look for proof of expertise, and AWS wants that proof easier to find.", benefit: "Application review drops from about a month to a week for five Competencies, and badges and case studies appear on your Marketplace listing." },
       id: "competencies", group: "B. AI delivery and Specializations", priority: 0,
       title: "Data and Amazon Connect Customer Competency expansions; faster reviews", status: "Enhancement", date: "Nov 2026 (19 Nov for Open Data and Connect)",
       types: ["Software", "Services"],
@@ -93,6 +97,7 @@
       ]
     },
     {
+      quick: { what: "A Partner Central capability combining co-marketing, co-selling and MDF to plan, fund and track campaigns in one place.", why: "For the first time, marketing spend can be linked directly to revenue.", benefit: "Live campaigns in under ten minutes, case studies from won deals in minutes, AWS intent signals on leads, and MDF open to more partners." },
       id: "demand", group: "C. Marketing and co-selling", priority: 4,
       title: "Demand Center in AWS Partner Central", status: "New", date: "Launched 20 Nov 2026",
       types: ["Services", "Software", "Resellers"],
@@ -115,6 +120,7 @@
       ]
     },
     {
+      quick: { what: "Account mapping with propensity signals, agentic co-selling, bulk opportunity updates, plain-language questions, and Quick and MCP integration with your own tools.", why: "AWS says speed now decides who wins the customer, so partners should spend less time on process.", benefit: "Better account targeting and less manual co-sell work. AWS\u0027s own data links regular use to larger deals, but that shows correlation, not cause." },
       id: "partner-central", group: "C. Marketing and co-selling", priority: 5,
       title: "AI-powered AWS Partner Central", status: "New", date: "Nov 2026 (analytics and Data Subscriptions 23 Nov)",
       types: ["Services", "Software", "MSP"],
@@ -132,6 +138,7 @@
       ]
     },
     {
+      quick: { what: "Transform runs MAP end to end in one agentic workflow. From mid-2027 MAP has two phases, Proof of Value and Deploy.", why: "Customers need modern foundations before AI, and today\u0027s MAP gives a flat pre-sales benefit regardless of complexity.", benefit: "Up to 3x more Proof of Value funding and up to 1.8x more for qualifying partner-led deployments. Current MAP stays available until mid-2027." },
       id: "map", group: "D. Migration and funding", priority: 3,
       title: "AWS Transform with MAP integration; revised MAP", status: "Programme change", date: "Now; revised MAP from mid-2027",
       types: ["Services", "Resellers"],
@@ -152,6 +159,7 @@
       ]
     },
     {
+      quick: { what: "Funding organized into Build, Market, Sell, and Adopt and Grow, each with three levels.", why: "Partners said ease of doing business matters most. Our reading, not an AWS statement: the bigger change is that funding for commercial engagements will be tied to revenue measured by AWS Revenue Measurement.", benefit: "You know what you qualify for before applying and get from eligibility to payout faster. It rolls out in phases from Q1 2027." },
       id: "funding", group: "D. Migration and funding", priority: 2,
       title: "Unified Partner Funding Framework", status: "Programme change", date: "Phased rollout from Q1 2027",
       types: ["Services", "Software", "MSP", "Resellers"],
@@ -170,6 +178,7 @@
       ]
     },
     {
+      quick: { what: "A five-stage maturity model where AI agents monitor, operate and optimize customer environments, with higher incentives as you mature.", why: "A large share of partner revenue now comes after the sale, in a managed services market Omdia forecasts at $650 billion in 2026.", benefit: "Customer attestations drop from weeks to under an hour. Continuous compliance replaces the annual audit in 2027." },
       id: "msp", group: "E. Managed services and security", priority: 0,
       title: "MSP Program: agentic-first managed services", status: "Programme change", date: "Continuous compliance planned 2027",
       types: ["MSP"],
@@ -185,6 +194,7 @@
       ]
     },
     {
+      quick: { what: "A no-cost assessment you offer customers running AI, followed by Continuum, whose AI agents test applications and code and return a fix on each release.", why: "Customers are adopting AI faster than they can secure it, and attackers use advanced models to find weaknesses at machine speed.", benefit: "The assessment is registered as a co-sell opportunity, and the fixes open follow-on work." },
       id: "security", group: "E. Managed services and security", priority: 0,
       title: "Security Health Improvement Program and AWS Continuum", status: "New", date: "Featured in the 2 Dec post",
       types: ["MSP", "Security"],
@@ -200,6 +210,7 @@
       ]
     },
     {
+      quick: { what: "Formerly Partner Revenue Measurement, now with deal-level attribution, identity and SaaS tagging, credit for every partner on shared workloads, and Bedrock coverage.", why: "Once funding follows the revenue you drive, measuring it accurately matters more.", benefit: "The revenue you drive shows up in your funding, co-sell support and recognition. EngFlow reports more than 10x the attributed revenue it could previously show." },
       id: "revenue", group: "F. Revenue measurement and social impact", priority: 0,
       title: "AWS Revenue Measurement", status: "Enhancement", date: "Formerly Partner Revenue Measurement",
       types: ["Services", "Software", "Data"],
@@ -217,6 +228,7 @@
       ]
     },
     {
+      quick: { what: "Connects qualified partners with mission-driven organizations in education, health and climate resilience.", why: "To extend partner impact beyond revenue.", benefit: "AWS funds a share of the work, which lowers customer cost and makes engagements easier to close." },
       id: "good", group: "F. Revenue measurement and social impact", priority: 0,
       title: "Partnerships for Good", status: "Programme update", date: "",
       types: ["Social Impact"],
@@ -264,6 +276,7 @@
     ["Mid-2027", "MAP moves from three phases to two"]
   ]
 };
+
 
 
 
