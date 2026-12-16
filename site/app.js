@@ -42,6 +42,20 @@
       $("prioBody").appendChild(tr);
     });
 
+  // Priority details: what / why / benefits
+  Object.keys(S.priorityDetails).forEach(function (k) {
+    var d = S.priorityDetails[k];
+    var a = S.announcements.filter(function (x) { return x.priority === Number(k); })[0];
+    var box = el("div", "pd");
+    box.appendChild(el("h3", "pd-title", k + ". " + a.title));
+    var w = el("div", "blk"); w.appendChild(el("h3", "", "What is it?")); w.appendChild(el("p", "", d.what)); box.appendChild(w);
+    var y = el("div", "blk"); y.appendChild(el("h3", "", "Why has it been added?")); y.appendChild(el("p", "", d.why));
+    if (d.whyNote) y.appendChild(el("p", "callout", d.whyNote));
+    box.appendChild(y);
+    var b = el("div", "blk"); b.appendChild(el("h3", "", "How can partners benefit?")); b.appendChild(list(d.benefits)); box.appendChild(b);
+    $("prioDetails").appendChild(box);
+  });
+  $("prioDetails").appendChild(el("p", "callout", S.priorityTakeaway));
   // Filters
   var types = ["All"];
   S.announcements.forEach(function (s) {
@@ -134,6 +148,7 @@
 
   render();
 })();
+
 
 
 

@@ -52,3 +52,7 @@ td a { color:#0b5cad; }
 .blk.opp p { margin:0; }
 .callout { background:#eef5fd; border-left:4px solid #0b5cad; padding:8px 14px; border-radius:4px; margin:14px 0 0; font-size:15px; }
 .cols:has(> :only-child) { grid-template-columns:1fr; }
+
+.pd { border-top:1px solid var(--line); margin-top:18px; padding-top:6px; }
+.pd .pd-title { font-size:17px; text-transform:none; letter-spacing:0; color:var(--ink); margin:10px 0 4px; }
+.pd .blk p { margin:0 0 6px; }

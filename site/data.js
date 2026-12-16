@@ -241,6 +241,68 @@
     6: "Competency launched June 2026; AI-generated plans added November 2026"
   },
 
+  priorityDetails: {
+    1: {
+      what: "The first AWS Specialization that validates agentic AI delivery from pilot to production. AWS-credentialed engineers work directly inside customer code and workflows. FDE Pathways credentials the individual engineers, and the Competency recognizes the partner organization.",
+      why: "AWS says customers have moved past experiments, and the hard part is now getting agentic systems into production inside their own workflows, data and controls. Customers also want proof a partner has done it before.",
+      benefits: [
+        "Production delivery in weeks rather than months or years.",
+        "A credential customers can find, with Specialization badges and case studies shown in your Marketplace listing.",
+        "Faster application review, down from about a month to a week."
+      ]
+    },
+    2: {
+      what: "Funding organized into four growth stages (Build, Market, Sell, Adopt and Grow), each with Foundational, Differentiated and Strategic levels. MDF, MAP and MSP funding sit under it.",
+      why: "AWS says partners told it that ease of doing business matters most. The aim is consistent benefit calculation, terms and payouts across programs.",
+      whyNote: "Our reading, not an AWS statement: the bigger shift is that funding for commercial engagements will be tied to revenue measured by AWS Revenue Measurement.",
+      benefits: [
+        "See what you qualify for before applying, and get from eligibility to payout faster.",
+        "Track eligible funding next to your revenue.",
+        "Phased rollout from Q1 2027. Current programs stay available meanwhile.",
+        "To benefit, set up Revenue Measurement properly."
+      ]
+    },
+    3: {
+      what: "AWS Transform now runs the Migration Acceleration Program end to end in one agentic workflow, from first opportunity through assessment, funding, contracting and incentive payout. From mid-2027, MAP moves from three phases to two: Proof of Value and Deploy.",
+      why: "Customers need modern foundations before they can build AI, and 92% of partners saw rising migration demand in the past year (Omdia). AWS says today's MAP gives a flat pre-sales benefit regardless of complexity, so funding is being matched to the work.",
+      benefits: [
+        "Up to 3x more Proof of Value funding, and up to 1.8x more for partner-led deployments that meet program criteria.",
+        "Less manual tracking of each deal.",
+        "In Omdia's study, 56% of Transform adopters saw double-digit gross margin gains.",
+        "Current MAP stays fully available until mid-2027."
+      ]
+    },
+    4: {
+      what: "A new Partner Central capability bringing co-marketing, co-selling and MDF together, so you can plan, fund and track campaigns in one place. It replaces Marketing Central.",
+      why: "AWS says that for the first time you can connect marketing investment directly to revenue.",
+      benefits: [
+        "Idea to live campaign in under ten minutes.",
+        "A won deal becomes a published case study in minutes, shown on your Marketplace listing.",
+        "Lead Enrichment adds AWS intent signals to your leads. Caylent reported propensity scores for 72% of its uploaded leads in under five minutes.",
+        "MDF opens to more partners."
+      ]
+    },
+    5: {
+      what: "Account mapping with propensity-to-buy signals, agentic co-selling, bulk updates for hundreds of opportunities, plain-language questions about revenue, pipeline and funding, and Skills in AWS Quick plus the Partner Central MCP Server for working from your own CRM.",
+      why: "AWS's view is that speed now decides who wins the customer, so partners should spend less time on process.",
+      benefits: [
+        "Target accounts where you and AWS are strongest together.",
+        "Register co-sell opportunities and request funding without leaving your own tools.",
+        "AWS reports that partners who consistently use Partner Central Agents launch deals twice as large and are 70% more likely to get AWS field-engaged co-sell, among partners with 50 or more launched deals. This is AWS internal data and shows correlation, not proof of cause."
+      ]
+    },
+    6: {
+      what: "A Competency validating that a partner can tie AWS investments to measurable cost savings, productivity gains or revenue growth. The newer piece is the Value Realization Plan, which AI in Partner Central can generate in minutes. AWS's post calls the Competency \"new\", but the BVR motion launched in June 2026, so present it as a June launch with new AI tooling.",
+      why: "Omdia puts 61% of partner revenue after the sale, in a managed services market forecast at $650 billion in 2026. BVR is meant to turn delivered results into proof for renewal and expansion.",
+      benefits: [
+        "Show customers measurable value after go-live, which supports renewals and follow-on work.",
+        "A visible credential.",
+        "It sits naturally after an FDE delivery, as the step that proves the outcome."
+      ]
+    }
+  },
+
+  priorityTakeaway: "Four of the six (FDE, Transform and MAP, Demand Center, Partner Central) tie into the revenue-linked funding model. Partners who don't set up AWS Revenue Measurement early may find the funding changes less favorable. This is our inference from the AWS post, not something AWS states in those words.",
   verification: [
     "Opened and read in full while preparing this page: the main re:Invent partner roundup (APN Blog, 2 December 2026) and the AWS Marketplace blog on agents buying, deploying and transacting.",
     "Dedicated announcement pages checked earlier in the research: Demand Center, Partner Central analytics, FDE Competency and BVR.",
@@ -264,6 +326,7 @@
     ["Mid-2027", "MAP moves from three phases to two"]
   ]
 };
+
 
 
 
